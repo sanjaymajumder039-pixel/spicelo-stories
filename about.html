@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | SpiceLo Stories - Indian Recipes & Food Stories</title>
+
+    <meta name="description" content="Discover SpiceLo Stories, created by Sanjay Majumdar. Explore Indian recipes, Bengali food, cooking tips, homemade food stories and practical cooking guides.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="author" content="Sanjay Majumdar">
+
+    <link rel="canonical" href="https://spicelostories.com/about.html">
+
+    <link rel="icon" type="image/png" href="images/spicelo-logo.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About SpiceLo Stories | Indian Recipes & Food Culture">
+    <meta property="og:description" content="Meet Sanjay Majumdar and discover the story behind SpiceLo Stories, a website sharing Indian recipes, cooking guides and food stories.">
+    <meta property="og:url" content="https://spicelostories.com/about.html">
+    <meta property="og:site_name" content="SpiceLo Stories">
+    <meta property="og:image" content="https://spicelostories.com/images/spicelo-logo.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About SpiceLo Stories">
+    <meta name="twitter:description" content="Discover our journey, Indian recipes, cooking guides and food stories.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4TXDD01LTX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-4TXDD01LTX');
+    </script>
+
+    <!-- About Page Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "name": "About SpiceLo Stories",
+        "url": "https://spicelostories.com/about.html",
+        "description": "Learn about SpiceLo Stories, its founder Sanjay Majumdar, and its focus on Indian recipes, cooking guides, food stories and Indian food culture.",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "SpiceLo Stories",
+            "url": "https://spicelostories.com/"
+        },
+        "about": {
+            "@type": "Person",
+            "name": "Sanjay Majumdar",
+            "jobTitle": "Creator of SpiceLo Stories"
+        }
+    }
+    </script>
+
+    <style>
+        /* About Page - Independent Styles */
+
+        .about-page {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            line-height: 1.8;
+            background: #fff;
+        }
+
+        .about-page *,
+        .about-page *::before,
+        .about-page *::after {
+            box-sizing: border-box;
+        }
+
+        .about-page__hero {
+            background: linear-gradient(135deg, #fff7ed, #fff1e6);
+            padding: 75px 20px;
+            text-align: center;
+        }
+
+        .about-page__hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(30px, 5vw, 46px);
+            line-height: 1.3;
+            color: #292929;
+            margin: 0 0 18px;
+        }
+
+        .about-page__hero p {
+            max-width: 760px;
+            margin: 0 auto;
+            font-size: 17px;
+            color: #555;
+        }
+
+        .about-page__container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 55px 22px;
+        }
+
+        .about-page__section {
+            margin-bottom: 48px;
+        }
+
+        .about-page__section h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(23px, 3vw, 30px);
+            line-height: 1.4;
+            color: #292929;
+            margin: 0 0 18px;
+        }
+
+        .about-page__section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 19px;
+            color: #333;
+            margin: 25px 0 10px;
+        }
+
+        .about-page__section p {
+            font-size: 16px;
+            color: #555;
+            margin: 0 0 17px;
+        }
+
+        .about-page__section ul,
+        .about-page__section ol {
+            padding-left: 24px;
+            margin: 12px 0 20px;
+        }
+
+        .about-page__section li {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .about-page__highlight {
+            background: #fff8f0;
+            border-left: 4px solid #d97706;
+            padding: 22px 25px;
+            border-radius: 5px;
+            margin: 25px 0;
+        }
+
+        .about-page__highlight p {
+            margin-bottom: 0;
+        }
+
+        .about-page__cta {
+            background: #fff7ed;
+            padding: 35px 25px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .about-page__cta h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 25px;
+            margin: 0 0 12px;
+            color: #292929;
+        }
+
+        .about-page__cta p {
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .about-page__button {
+            display: inline-block;
+            background: #c65d16;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        .about-page__button:hover {
+            background: #9f4610;
+            color: #fff;
+        }
+
+        .about-page__breadcrumb {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 18px 22px 0;
+            font-size: 14px;
+            color: #777;
+        }
+
+        .about-page__breadcrumb a {
+            color: #a94d12;
+            text-decoration: none;
+        }
+
+        .about-page__breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .about-page__hero {
+                padding: 55px 18px;
+            }
+
+            .about-page__hero p {
+                font-size: 15px;
+            }
+
+            .about-page__container {
+                padding: 38px 18px;
+            }
+
+            .about-page__section {
+                margin-bottom: 38px;
+            }
+
+            .about-page__section p,
+            .about-page__section li {
+                font-size: 15px;
+            }
+
+            .about-page__highlight {
+                padding: 18px;
+            }
+        }
+        /* SpiceLo Stories - Heading Brand Styling */
+
+.about-page__section h2,
+.about-page__cta h2 {
+    color: #c65d16;
+    position: relative;
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 12px;
+}
+
+.about-page__section h2::after,
+.about-page__cta h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65px;
+    height: 3px;
+    background: #c65d16;
+    border-radius: 5px;
+}
+
+.about-page__section h3 {
+    color: #c65d16;
+}
+/* SpiceLo Stories - Compact Section Spacing */
+
+.about-page__container {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.about-page__section {
+    margin-bottom: 28px;
+}
+
+.about-page__section h2 {
+    margin-bottom: 14px;
+}
+
+.about-page__section h3 {
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.about-page__section p {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    .about-page__container {
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+    .about-page__section {
+        margin-bottom: 25px;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- Main Navigation -->
+    <nav>
+        <a href="index.html#home">Home</a>
+        <a href="index.html#recipes">Recipes</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="disclaimer.html">Disclaimer</a>
+    </nav>
+
+    <main class="about-page">
+
+        <div class="about-page__breadcrumb">
+            <a href="index.html">Home</a> &gt; About Us
+        </div>
+
+        <!-- Hero Section -->
+        <header class="about-page__hero">
+            <h1>About SpiceLo Stories</h1>
+
+            <p>
+                Discover Indian recipes, practical cooking guides, homemade food stories,
+                and the traditions that bring people together through food.
+            </p>
+        </header>
+
+        <div class="about-page__container">
+
+            <!-- About SpiceLo Stories -->
+            <section class="about-page__section">
+                <h2>Welcome to SpiceLo Stories</h2>
+
+                <p>
+                    Welcome to <strong>SpiceLo Stories</strong> - a place for recipes,
+                    cooking guides, food stories, and Indian food culture.
+                </p>
+
+                <p>
+                    We focus primarily on Indian recipes, including Bengali,
+                    North Indian, South Indian, and other regional cuisines.
+                    Our goal is to make everyday cooking easier and more enjoyable
+                    through simple recipes and practical cooking ideas.
+                </p>
+
+                <p>
+                    Food is an important part of everyday life. It connects families,
+                    brings people together, and carries memories of different places
+                    and traditions. Through SpiceLo Stories, we aim to share that
+                    connection with readers who enjoy homemade food and cooking.
+                </p>
+            </section>
+
+            <!-- Founder Story -->
+            <section class="about-page__section">
+                <h2>About the Founder - Sanjay Majumdar</h2>
+
+                <p>
+                    My name is <strong>Sanjay Majumdar</strong>, and I am the creator
+                    of SpiceLo Stories.
+                </p>
+
+                <p>
+                    My journey began in 2024 when I moved to Bengaluru and started
+                    working in the aviation industry at Kempegowda International Airport.
+                </p>
+
+                <p>
+                    During that time, I noticed that many people were doing something
+                    creative alongside their regular jobs. One small experience
+                    inspired me in a different way.
+                </p>
+
+                <p>
+                    Whenever my friends came to the office with homemade lunch,
+                    I became curious and asked whether they cooked their food
+                    themselves. They told me that they did. This encouraged me
+                    to start preparing my own meals and exploring cooking at home.
+                </p>
+
+                <p>
+                    As I started cooking, I thought about sharing my recipes
+                    with other people so they could also discover simple food ideas.
+                </p>
+
+                <p>
+                    I prepare the recipes myself, and sometimes my wife helps me
+                    with cooking. Our everyday cooking experiences inspire the
+                    recipes and food ideas we share.
+                </p>
+
+                <p>
+                    Later, while learning Applied AI, I became interested in
+                    creating a website. That learning experience gave me the
+                    inspiration and confidence to build SpiceLo Stories and
+                    begin sharing recipes online.
+                </p>
+
+                <p>
+                    Today, SpiceLo Stories is a place where I aim to share recipes,
+                    cooking ideas, food stories, and the joy of everyday cooking.
+                </p>
+            </section>
+
+            <!-- Purpose -->
+            <section class="about-page__section">
+                <h2>Our Purpose</h2>
+
+                <p>
+                    At SpiceLo Stories, our purpose is to make everyday cooking
+                    easier and more enjoyable for everyone.
+                </p>
+
+                <p>
+                    We believe that cooking does not need to be complicated.
+                    Our aim is to share simple recipes, practical cooking ideas,
+                    and helpful guidance that people can use in their own kitchens.
+                </p>
+
+                <p>
+                    Whether you are a beginner learning to cook or someone who
+                    enjoys preparing meals for family, we want to inspire you
+                    to explore new dishes and enjoy the experience of homemade food.
+                </p>
+
+                <div class="about-page__highlight">
+                    <p>
+                        Our goal is simple: to bring people closer to the joy
+                        of cooking, one recipe at a time.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Content Categories -->
+            <section class="about-page__section">
+                <h2>What You Will Find on SpiceLo Stories</h2>
+
+                <p>
+                    At SpiceLo Stories, we share food-related content inspired
+                    by everyday home cooking and Indian food traditions.
+                </p>
+
+                <h3>1. Indian Recipes</h3>
+
+                <p>
+                    Discover recipes from different parts of India, including
+                    Bengali, North Indian, South Indian, and other regional cuisines.
+                    Explore everyday meals, traditional dishes, and food ideas
+                    for your home kitchen.
+                </p>
+
+                <h3>2. Cooking Tips and Guides</h3>
+
+                <p>
+                    Explore useful cooking tips, ingredient information, and
+                    simple guidance to make everyday cooking easier.
+                </p>
+
+                <h3>3. Food Stories</h3>
+
+                <p>
+                    Enjoy stories and experiences that celebrate homemade food,
+                    family meals, and the memories connected with cooking.
+                </p>
+
+                <h3>4. Indian Food Culture</h3>
+
+                <p>
+                    Learn about traditional dishes, regional food practices,
+                    and the cultural stories behind Indian cuisine.
+                </p>
+
+                <p>
+                    We aim to make our content simple, informative, and enjoyable
+                    for food lovers.
+                </p>
+            </section>
+
+            <!-- Our Approach -->
+            <section class="about-page__section">
+                <h2>Our Approach to Sharing Recipes</h2>
+
+                <p>
+                    At SpiceLo Stories, we believe that good food starts with
+                    simple ideas and clear instructions.
+                </p>
+
+                <h3>Simple Language</h3>
+
+                <p>
+                    We explain recipes and cooking methods in easy-to-understand
+                    language so that beginners and experienced home cooks can
+                    follow along.
+                </p>
+
+                <h3>Practical Cooking</h3>
+
+                <p>
+                    We focus on practical recipes and cooking ideas that people
+                    can try in their everyday kitchens.
+                </p>
+
+                <h3>Clear Information</h3>
+
+                <p>
+                    We aim to provide clear ingredient lists, cooking steps,
+                    and helpful details to make recipes easier to follow.
+                </p>
+
+                <h3>Honest Sharing</h3>
+
+                <p>
+                    We share our cooking experiences and food knowledge honestly.
+                    We avoid making claims that we cannot support.
+                </p>
+
+                <p>
+                    Our goal is to make cooking more accessible, enjoyable,
+                    and rewarding.
+                </p>
+            </section>
+
+            <!-- Recipe Accuracy -->
+            <section class="about-page__section">
+                <h2>Our Recipe Information and Accuracy</h2>
+
+                <p>
+                    At SpiceLo Stories, we believe that clear and practical
+                    recipe information helps readers cook with confidence.
+                </p>
+
+                <p>
+                    Our recipes are based on our home cooking experiences.
+                    Sanjay prepares the recipes himself, sometimes with help
+                    from his wife.
+                </p>
+
+                <p>We aim to provide:</p>
+
+                <ul>
+                    <li>Ingredient lists with quantities.</li>
+                    <li>Step-by-step cooking instructions.</li>
+                    <li>Cooking time, whenever available.</li>
+                    <li>Serving information, whenever available.</li>
+                    <li>Helpful details based on our cooking experience.</li>
+                </ul>
+
+                <p>
+                    Cooking results may vary depending on ingredients, equipment,
+                    and individual cooking methods. We encourage readers to
+                    adjust recipes according to their preferences and kitchen needs.
+                </p>
+            </section>
+
+            <!-- Transparency -->
+            <section class="about-page__section">
+                <h2>Transparency and Website Information</h2>
+
+                <p>
+                    At SpiceLo Stories, we believe in being honest and transparent
+                    with our readers.
+                </p>
+
+                <p>
+                    SpiceLo Stories is created and managed by Sanjay Majumdar.
+                    Our recipes and food-related content are inspired by our
+                    home cooking experiences and interest in Indian food.
+                </p>
+
+                <p>
+                    We may display advertisements through services such as
+                    Google AdSense to support the website and its ongoing development.
+                </p>
+
+                <p>
+                    In the future, we may also include affiliate links to products
+                    that are relevant to cooking and food. If readers purchase
+                    products through these links, we may earn a commission at
+                    no additional cost to them.
+                </p>
+
+                <p>
+                    Our goal is to provide useful and honest content while
+                    maintaining the trust of our readers.
+                </p>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="about-page__cta">
+                <h2>Explore Recipes and Enjoy Cooking</h2>
+
+                <p>
+                    Thank you for being part of the SpiceLo Stories journey.
+                    Explore our recipes and discover simple ideas for your kitchen.
+                </p>
+
+                <a href="index.html#recipes" class="about-page__button">
+                    Explore Our Recipes
+                </a>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
