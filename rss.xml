@@ -129,6 +129,13 @@
       <enclosure url="/images/aloo-gobhi-sabzi.jpg" type="image/jpeg"/>
      <media:content url="/images/aloo-gobhi-sabzi.jpg" medium="image"/>
     </item>
+    <item>
+      <title>Easy Homemade Aloo Paratha Recipe</title>
+      <link>https://spicelostories.com/aloo-paratha.html</link>
+      <description>Learn how to make homemade Aloo Paratha with potatoes, onion and simple Indian spices. An easy stuffed potato paratha recipe for two, made with love.</description>
+      <enclosure url="https://spicelostories.com/images/homemade-aloo-paratha.jpg" type="image/jpeg"/>
+      <media:content url="https://spicelostories.com/images/homemade-aloo-paratha.jpg" medium="image"/>
+    </item>
   </channel>
 
 </rss>
